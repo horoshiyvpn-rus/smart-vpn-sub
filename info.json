@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-07T21:36:59.295907+00:00",
+  "updated": "2026-12-08T10:34:48.469106+00:00",
   "best_server": {
-    "name": "%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%7C%20%5B%2ACIDR%5D%20VK",
-    "host": "node-200-09.whitenetwork.cloud",
-    "port": 7448,
-    "ping_ms": 148,
+    "name": "%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B%2ACIDR%5D%20VK",
+    "host": "app.streamru29.net",
+    "port": 443,
+    "ping_ms": 165,
     "stability": "100%",
     "is_vk": true,
     "is_ya": false
   },
   "top_servers_count": 5,
-  "tested_count": 53,
-  "stable_count": 53,
-  "vk_servers_found": 53,
+  "tested_count": 8,
+  "stable_count": 8,
+  "vk_servers_found": 8,
   "ya_servers_found": 0,
-  "excluded_count": 3,
+  "excluded_count": 0,
   "blacklist_size": 0
 }
