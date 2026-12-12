@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-11T10:03:22.089438+00:00",
+  "updated": "2026-12-12T03:25:22.398346+00:00",
   "best_server": {
-    "name": "%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%5B%2ACIDR%5D%20VK",
-    "host": "185.86.145.166",
-    "port": 47831,
-    "ping_ms": 129,
+    "name": "%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%5B%2ACIDR%5D%20VK",
+    "host": "89.208.196.130",
+    "port": 7447,
+    "ping_ms": 136,
     "stability": "100%",
     "is_vk": true,
     "is_ya": false
   },
   "top_servers_count": 5,
-  "tested_count": 29,
-  "stable_count": 20,
-  "vk_servers_found": 29,
+  "tested_count": 14,
+  "stable_count": 10,
+  "vk_servers_found": 14,
   "ya_servers_found": 0,
   "excluded_count": 0,
   "blacklist_size": 1
