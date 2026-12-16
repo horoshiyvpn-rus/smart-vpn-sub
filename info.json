@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-15T04:47:28.863585+00:00",
+  "updated": "2026-12-16T03:30:50.837941+00:00",
   "best_server": {
-    "name": "%F0%9F%87%AA%F0%9F%87%AA%20Estonia%20%5B%2ACIDR%5D%20VK",
-    "host": "185.86.145.216",
-    "port": 10458,
+    "name": "%F0%9F%87%B0%F0%9F%87%BF%20Kazakhstan%20%5B%2ACIDR%5D%20VK",
+    "host": "37.139.43.209",
+    "port": 443,
     "ping_ms": 152,
     "stability": "100%",
     "is_vk": true,
     "is_ya": false
   },
   "top_servers_count": 5,
-  "tested_count": 30,
-  "stable_count": 27,
-  "vk_servers_found": 30,
+  "tested_count": 10,
+  "stable_count": 9,
+  "vk_servers_found": 10,
   "ya_servers_found": 0,
-  "excluded_count": 3,
+  "excluded_count": 27,
   "blacklist_size": 0
 }
