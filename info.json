@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-18T14:49:58.433118+00:00",
+  "updated": "2026-12-18T20:25:41.507595+00:00",
   "best_server": {
-    "name": "%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%20%5B%2ACIDR%5D%20VK",
+    "name": "%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D%20VK",
     "host": "slimelk.com",
     "port": 443,
-    "ping_ms": 193,
+    "ping_ms": 292,
     "stability": "100%",
     "is_vk": true,
     "is_ya": false
   },
   "top_servers_count": 5,
-  "tested_count": 22,
-  "stable_count": 10,
-  "vk_servers_found": 22,
+  "tested_count": 21,
+  "stable_count": 9,
+  "vk_servers_found": 21,
   "ya_servers_found": 0,
-  "excluded_count": 15,
+  "excluded_count": 18,
   "blacklist_size": 0
 }
