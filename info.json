@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-24T11:17:02.656059+00:00",
+  "updated": "2026-12-25T15:35:34.130072+00:00",
   "best_server": {
-    "name": "%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D%20VK",
-    "host": "sub-edge-14-1g.whitenw.net",
-    "port": 10454,
-    "ping_ms": 178,
+    "name": "%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%5B%2ACIDR%5D%20VK",
+    "host": "cdn598.birtix-vids.net",
+    "port": 52499,
+    "ping_ms": 225,
     "stability": "100%",
     "is_vk": true,
     "is_ya": false
@@ -14,6 +14,6 @@
   "stable_count": 5,
   "vk_servers_found": 5,
   "ya_servers_found": 0,
-  "excluded_count": 10,
+  "excluded_count": 0,
   "blacklist_size": 0
 }
