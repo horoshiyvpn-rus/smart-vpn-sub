@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-30T05:47:39.277748+00:00",
+  "updated": "2026-12-30T21:56:43.533408+00:00",
   "best_server": {
     "name": "%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%5B%2ACIDR%5D%20VK",
-    "host": "cdn603.birtix-vids.net",
-    "port": 21654,
-    "ping_ms": 170,
+    "host": "185.86.147.85",
+    "port": 9443,
+    "ping_ms": 132,
     "stability": "100%",
     "is_vk": true,
     "is_ya": false
   },
-  "top_servers_count": 5,
-  "tested_count": 5,
-  "stable_count": 5,
-  "vk_servers_found": 5,
+  "top_servers_count": 2,
+  "tested_count": 2,
+  "stable_count": 2,
+  "vk_servers_found": 2,
   "ya_servers_found": 0,
-  "excluded_count": 0,
+  "excluded_count": 4,
   "blacklist_size": 0
 }
